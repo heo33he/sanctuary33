@@ -1,7 +1,7 @@
 {
   "title": "샘터 — SANCTUARY",
   "version": "0.3",
-  "updated": "2026-12-30T23:07:07+09:00",
+  "updated": "2026-12-30T23:15:32+09:00",
   "order": [
     "px-40118619",
     "pxv-13348513",
@@ -31,7 +31,8 @@
     "met-56906",
     "px-3413096",
     "aic-65811",
-    "px-29355998"
+    "px-29355998",
+    "met-188691"
   ],
   "items": [
     {
@@ -647,13 +648,34 @@
       "height": 1013,
       "pos": "50% 50%",
       "license": "Pexels License"
+    },
+    {
+      "id": "met-188691",
+      "kind": "art",
+      "source": "met",
+      "title": "Teapot with Japanese-style flowers",
+      "author": "Worcester factory",
+      "credit": "Worcester factory · The Metropolitan Museum of Art · ca. 1770",
+      "link": "https://www.metmuseum.org/art/collection/search/188691",
+      "src": "assets/art/met-188691.jpg",
+      "palette": [
+        "#201f1f",
+        "#6b6a68",
+        "#a3a0a1",
+        "#f5f6f5"
+      ],
+      "width": 1600,
+      "height": 1199,
+      "license": "CC0 · The Met Open Access",
+      "medium": "Soft-paste porcelain painted with colored enamels over transparent glaze",
+      "date": "ca. 1770"
     }
   ],
   "counts": {
-    "total": 29,
+    "total": 30,
     "photos": 12,
     "videos": 3,
-    "artworks": 14
+    "artworks": 15
   },
   "credits": "Photographs & motion: Pexels (Pexels License). Open-access artworks: Art Institute of Chicago (CC0), Cleveland Museum of Art (CC0), The Metropolitan Museum of Art (Open Access, CC0)."
 }
