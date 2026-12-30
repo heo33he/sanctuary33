@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>샘터 — SANCTUARY</title>
+  <meta name="description" content="색과 빛, 형태와 여백을 생각 없이 넘겨 보는 디자이너들의 샘터.">
+  <meta name="theme-color" content="#F6F5F1" id="meta-theme">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/fonts/notoserifkr-300-saemteo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body id="top">
+  <header class="bar">
+    <a class="wordmark" href="#top" aria-label="샘터 — 맨 위로">
+      <span class="wm-ko">샘터</span><span class="wm-dot" aria-hidden="true"></span>
+      <span class="wm-en">SANCTUARY</span>
+    </a>
+    <nav class="tools" aria-label="도구">
+      <button class="tool" id="btn-shuffle" type="button" aria-label="순서 섞기"><span class="ico">↻</span><span class="lbl">셔플</span></button>
+      <button class="tool" id="btn-saved" type="button" aria-pressed="false" aria-label="저장한 장면만 보기"><span class="ico" id="saved-ico">♡</span><span class="lbl">저장</span><span class="count" id="saved-count"></span></button>
+      <button class="dot-btn" id="btn-theme" type="button" aria-label="라이트 · 다크 전환"><span class="dot"></span></button>
+    </nav>
+  </header>
+
+  <main id="stream" class="stream" aria-live="polite"></main>
+
+  <div id="ad-end" class="ad-end"></div>
+
+  <footer class="colophon" id="colophon">
+    <p class="colo-mark"><span class="wm-ko">샘터</span></p>
+    <p class="colo-line">Photographs — Pexels<br>Open-access artworks — Art Institute of Chicago · Cleveland Museum of Art · The Metropolitan Museum of Art</p>
+    <button class="tool colo-again" id="btn-shuffle-2" type="button"><span class="ico">↻</span><span class="lbl">다시 섞기</span></button>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="원본 보기" hidden>
+    <button class="lb-close" id="lb-close" type="button" aria-label="닫기">×</button>
+    <figure class="lb-figure">
+      <img class="lb-img" id="lb-img" alt="">
+      <video class="lb-video" id="lb-video" controls muted loop playsinline preload="metadata" hidden></video>
+      <figcaption class="lb-cap" id="lb-cap"></figcaption>
+    </figure>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">이 페이지는 JavaScript가 필요합니다.</p></noscript>
+  <script src="app.js" defer></script>
+</body>
+</html>
