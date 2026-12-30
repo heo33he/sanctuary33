@@ -61,5 +61,5 @@ jobs:
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != '' }}
         run: |
           rm -rf _site && mkdir -p _site
-          cp -r index.html style.css app.js feed.json favicon.svg assets _site/
+          cp -r index.html style.css app.js feed.json favicon.svg assets ads.txt robots.txt sitemap.xml 4ef4c3ef9f63a92bb84f86245f3e5a24.txt _site/
           npx --yes wrangler@3 pages deploy _site --project-name=sanctuary33 --branch=main --commit-dirty=true
