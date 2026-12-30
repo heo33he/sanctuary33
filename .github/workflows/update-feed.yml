@@ -59,4 +59,7 @@ jobs:
 
       - name: (Optional) Deploy to Cloudflare Pages
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != '' }}
-        run: npx --yes wrangler@3 pages deploy . --project-name=sanctuary33 --branch=main --commit-dirty=true
+        run: |
+          rm -rf _site && mkdir -p _site
+          cp -r index.html style.css app.js feed.json favicon.svg assets _site/
+          npx --yes wrangler@3 pages deploy _site --project-name=sanctuary33 --branch=main --commit-dirty=true

@@ -54,7 +54,7 @@ scripts/fetch_pexels_feed.py    Pexels 공식 API 자동 수급 (PEXELS_API_KEY 
   3. 변경이 있으면 `chore(feed): daily update YYYY-MM-DD` 커밋으로 푸시합니다.
 - 수동 실행: `gh workflow run update-feed.yml -R heo33he/sanctuary33` (또는 Actions 탭 → Run workflow).
 - **최초 수동 실행(2026-12-30) 성공** — Actions run `52767767446` · `met-188691` «Teapot with Japanese-style flowers»(Public Domain)를 자동 발견해 `chore(feed): daily update 2026-12-30` 커밋으로 누적(30 장면).
-- **Cloudflare Pages 자동 배포**(선택): 저장소 `Settings → Secrets and variables → Actions` 에 `CLOUDFLARE_API_TOKEN` · `CLOUDFLARE_ACCOUNT_ID` 를 넣으면 마지막 단계가 `wrangler pages deploy . --project-name=sanctuary33` 로 프로덕션을 갱신합니다. 시크릿이 없으면 그 단계는 조용히 건너뜁니다(워크플로는 성공).
+- **Cloudflare Pages 자동 배포**(연결됨): 저장소 `Settings → Secrets and variables → Actions` 의 `CLOUDFLARE_API_TOKEN`(권한: Cloudflare Pages:Edit) · `CLOUDFLARE_ACCOUNT_ID` 로 마지막 단계가 사이트 파일만 `_site/`에 모아 `wrangler pages deploy _site --project-name=sanctuary33 --branch=main` 으로 프로덕션을 갱신합니다. 시크릿이 없으면 그 단계는 조용히 건너뜁니다(워크플로는 성공).
 - (선택) `PEXELS_API_KEY` 시크릿이 있으면 컬러 사진 1장을 추가로 수급합니다.
 
 ```bash
