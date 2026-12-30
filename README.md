@@ -5,8 +5,8 @@
 
 - 라이브: https://sanctuary33.pages.dev
 - GitHub: https://github.com/heo33he/sanctuary33 (매일 05:00 KST 자동 갱신 워크플로 `.github/workflows/update-feed.yml`)
-- 구성: **30 장면** = Pexels 컬러 사진 12 + 미술관 오픈 아카이브 컬러 명작 15(큐레이션 14 + 2026-12-30 자동 발견 1: `met-188691`) + **1080p 컬러 무음 루프 영상 3**
-  (Art Institute of Chicago 8 · Cleveland Museum of Art 4 · The Metropolitan Museum of Art 3 · 모두 CC0 / Public Domain)
+- 구성: **31 장면** (2026-12-30 기준 · 매일 `--discover` 로 1점씩 늘어남) = Pexels 컬러 사진 12 + 미술관 오픈 아카이브 컬러 명작 16(큐레이션 14 + 자동 발견 2: `met-188691` · `met-288537`) + **1080p 컬러 무음 루프 영상 3**
+  (Art Institute of Chicago 8 · Cleveland Museum of Art 4 · The Metropolitan Museum of Art 4 · 모두 CC0 / Public Domain)
 - **광고 예약 슬롯(AD_SLOT) 4곳** — 장면 8장마다 1곳(8·16·24 뒤) + 컬로폰 위 1곳. 실제 광고 코드 없이 조용한 점선 프레임만.
 
 ## v0.3에서 달라진 것 — 칼선명 1080p 컬러 무음 루프 영상 3편
@@ -27,7 +27,7 @@
 ### v0.2 (이어받은 내용)
 - 기본 테마 = 밝은 갤러리 화이트 `#F6F5F1` (우상단 점 토글로 다크 `#0D0D0F`). 포인트 컬러는 Studio&more 풍 일렉트릭 블루 `#0B43ED`.
 - 모니터에 꽉 차는 16:9 시네마 프레임 — PC `width: min(94vw, 1600px, 82vh*16/9)` · `aspect-ratio: 16/9` · `object-fit: cover` · 모바일은 `4/5`.
-- 라이트박스 · 컬러 칩 4개(호버 Hex 툴팁 · 클릭 복사 + 토스트) · 큰 세리프 인덱스 `01 / 30` · 스크롤 진입 모션.
+- 라이트박스 · 컬러 칩 4개(호버 Hex 툴팁 · 클릭 복사 + 토스트) · 큰 세리프 인덱스 `01 / 31` · 스크롤 진입 모션.
 
 ## 파일
 
@@ -53,7 +53,7 @@ scripts/fetch_pexels_feed.py    Pexels 공식 API 자동 수급 (PEXELS_API_KEY 
   2. 메트 검색에서 **새 CC0 원작 1점**을 골라 `assets/art/`에 내려받아 `feed.json` `order` 끝에 누적한 뒤
   3. 변경이 있으면 `chore(feed): daily update YYYY-MM-DD` 커밋으로 푸시합니다.
 - 수동 실행: `gh workflow run update-feed.yml -R heo33he/sanctuary33` (또는 Actions 탭 → Run workflow).
-- **최초 수동 실행(2026-12-30) 성공** — Actions run `52767767446` · `met-188691` «Teapot with Japanese-style flowers»(Public Domain)를 자동 발견해 `chore(feed): daily update 2026-12-30` 커밋으로 누적(30 장면).
+- **수동 실행 2회 성공(2026-12-30)** — run `52767767446`: `met-188691` «Teapot with Japanese-style flowers» 자동 발견 → 30 장면 / run `52769462826`: `met-288537` «[Two Japanese Men and One Japanese Woman Posing with Flowering Branches]» 자동 발견 + **Cloudflare Pages 프로덕션 자동 배포(`Uploaded 2 files · Deployment complete https://7476caf3.sanctuary33.pages.dev`)** → 31 장면.
 - **Cloudflare Pages 자동 배포**(연결됨): 저장소 `Settings → Secrets and variables → Actions` 의 `CLOUDFLARE_API_TOKEN`(권한: Cloudflare Pages:Edit) · `CLOUDFLARE_ACCOUNT_ID` 로 마지막 단계가 사이트 파일만 `_site/`에 모아 `wrangler pages deploy _site --project-name=sanctuary33 --branch=main` 으로 프로덕션을 갱신합니다. 시크릿이 없으면 그 단계는 조용히 건너뜁니다(워크플로는 성공).
 - (선택) `PEXELS_API_KEY` 시크릿이 있으면 컬러 사진 1장을 추가로 수급합니다.
 
